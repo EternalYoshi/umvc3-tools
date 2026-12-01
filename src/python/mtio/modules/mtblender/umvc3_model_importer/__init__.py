@@ -2,10 +2,9 @@ bl_info = {
 "name": "UMVC3 Model Importer",
 "description":"For importing UMVC3 Models.",
 "author":"TGE's code adapted by Eternal Yoshi, Help and Export fix by ArcherOfLegend",
-"version":(0,8),
-"blender":(3,6,0),
+"version":(1,0),
+"blender":(4,0,0),
 "location": "View 3D > Tool Shelf > MT Framework",
-"warning": "In progress.",
 "category":"All",
 }
 
